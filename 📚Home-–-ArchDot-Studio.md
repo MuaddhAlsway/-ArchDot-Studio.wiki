@@ -1,4 +1,4 @@
-# ArchDot Studio - JavaScript Logic Overview
+# 📚 JavaScript Logic – ArchDot Studio 
 
 Welcome to the ArchDot Studio JavaScript Wiki. This wiki documents the key JavaScript components powering the site.
 
